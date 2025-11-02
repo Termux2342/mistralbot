@@ -1,0 +1,6 @@
+mistralai
+pytelegrambotapi
+aiomysql
+aiohttp
+tiktoken
+dotenv
